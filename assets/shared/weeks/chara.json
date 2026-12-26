@@ -1,0 +1,32 @@
+{
+	"songs": [
+		[
+			"charakill",
+			"Chara",
+			[
+				146,
+				155,
+				135
+			]
+		]
+	],
+	"hiddenUntilUnlocked": false,
+	"hideFreeplay": false,
+	"weekBackground": "dl",
+	"difficulties": "easy, hard",
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"storyName": "dont listen",
+	"weekName": "dont listen",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"hideStoryMode": false,
+	"weekBefore": "tutorial",
+	"startUnlocked": true
+}
